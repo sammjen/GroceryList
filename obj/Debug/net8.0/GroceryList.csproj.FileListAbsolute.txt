@@ -1,0 +1,14 @@
+/Users/samjenson/RiderProjects/GroceryList/bin/Debug/net8.0/GroceryList
+/Users/samjenson/RiderProjects/GroceryList/bin/Debug/net8.0/GroceryList.deps.json
+/Users/samjenson/RiderProjects/GroceryList/bin/Debug/net8.0/GroceryList.runtimeconfig.json
+/Users/samjenson/RiderProjects/GroceryList/bin/Debug/net8.0/GroceryList.dll
+/Users/samjenson/RiderProjects/GroceryList/bin/Debug/net8.0/GroceryList.pdb
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.AssemblyInfoInputs.cache
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.AssemblyInfo.cs
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.csproj.CoreCompileInputs.cache
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.dll
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/refint/GroceryList.dll
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.pdb
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.genruntimeconfig.cache
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/ref/GroceryList.dll
