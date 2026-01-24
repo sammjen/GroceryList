@@ -4,7 +4,7 @@ public class FoodSystem
 {
     // creating a new list
     private List<FoodItem> inventoryList = new List<FoodItem>(); 
-// creating a constructor for our future object
+// creating a method for our future object
     public void AddFoodItem(string name, string category, int quantity, string expirationDate)
     {
         // creating a new fooditem object and appending it to our list
