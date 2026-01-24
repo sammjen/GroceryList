@@ -7,8 +7,6 @@ class Program
     // our main method
     static void Main()
     {
-        // RENAMED: Changed 'FoodItem' to 'FoodSystem' to match the correct class structure
-        // RENAMED: Changed variable from 'myItem' to 'mySystem'
         FoodSystem mySystem = new FoodSystem();
         
         // setting up a boolean that allows us to exit the program when done
@@ -36,7 +34,7 @@ class Program
                 
                 Console.WriteLine("Enter the category of the food (i.e. 'Canned Goods', 'Dairy', 'Produce'): ");
                 string category = Console.ReadLine();
-                
+                // error handling for the number of food items
                 Console.WriteLine("Enter the quantity of the food: ");
                 if (int.TryParse(Console.ReadLine(), out int quantity) && quantity >= 0)
                 {
@@ -63,8 +61,6 @@ class Program
                 // putting it into a new variable
                 string name = Console.ReadLine();
                 
-                // RENAMED: calling method on 'mySystem'
-                // Note: Make sure your FoodSystem.cs method is named 'DeleteFoodItem' now
                 mySystem.DeleteFoodItem(name.Trim());
                 
                 Console.WriteLine("Attempted to delete item.");
@@ -72,7 +68,6 @@ class Program
             // if 3, we print the entirety of the list
             else if (response == "3")
             {
-                // RENAMED: calling method on 'mySystem'
                 mySystem.PrintList();
             }
             // if 4, we exit the program
