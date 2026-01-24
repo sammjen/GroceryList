@@ -1,36 +1,19 @@
 namespace GroceryList;
 
-public class FoodItem
+public class FoodItem 
 {
-    private List<FoodSystem> inventoryList = new List<FoodSystem>();
-
-    public void AddFoodItem(string name, string category, int quantity, string expirationDate)
-    {
-        FoodSystem newItem = new FoodSystem(name, category, quantity, expirationDate);
-        inventoryList.Add(newItem);
-    }
-
-    public void DeleteFoodSystem(string name)
-    {
-        inventoryList.RemoveAll(item => item.Name.Equals(name, StringComparison.OrdinalIgnoreCase));
-    }
-
-    public void PrintList()
-    {
-        Console.WriteLine("\n--- Current Inventory ---");
-        if (inventoryList.Count == 0)
-        {
-            Console.WriteLine("No items found");
-        }
-        else
-        {
-            foreach (FoodSystem item in inventoryList)
-            {
-                Console.WriteLine($"Name: {item.Name}, Category: {item.Category}, Quantity: {item.Quantity}, Expires: {item.ExpirationDate}");
-            }
-        }
-        Console.WriteLine("-------------------------\n");
-    }
+    // creating the blueprint for our future object that will store everything
+    public string Name;
+    public string Category;
+    public int Quantity;
+    public string ExpirationDate;
     
-    
+    // creating the constructor
+    public FoodItem(string name, string category, int quantity, string expirationDate)
+    {
+        Name = name;
+        Category = category;
+        Quantity = quantity;
+        ExpirationDate = expirationDate;
+    }
 }

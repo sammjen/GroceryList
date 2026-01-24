@@ -12,3 +12,4 @@
 /Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.pdb
 /Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.genruntimeconfig.cache
 /Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/ref/GroceryList.dll
+/Users/samjenson/RiderProjects/GroceryList/obj/Debug/net8.0/GroceryList.sourcelink.json
